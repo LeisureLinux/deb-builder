@@ -9,10 +9,10 @@ homepage: https://github.com/librespeed/speedtest-cli
 section: utils
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v1.0.14"
-latest_tag: "v1.0.14"
-commit_hash: "42e5f76c90e64e04ab7079fd76d833dfe41805da"
-upstream_version: "1.0.14"
+version_tag: "v1.0.15"
+latest_tag: "v1.0.15"
+commit_hash: "8aefd77bd4bde428cd86d3622102f0ac0443d96e"
+upstream_version: "1.0.15"
 
 # Go 构建配置
 ldflags: "-s -w"

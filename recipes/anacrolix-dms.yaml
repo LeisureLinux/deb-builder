@@ -9,10 +9,10 @@ homepage: https://github.com/anacrolix/dms
 section: devel
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v1.8.0"
-latest_tag: "v1.8.0"
-commit_hash: "a259fcd5b174dc920a5fb841c0814cfa300ade5f"
-upstream_version: "1.8.0"
+version_tag: "v1.9.0"
+latest_tag: "v1.9.0"
+commit_hash: "d87c61b2d337557726d0e274162dddbb163a24c3"
+upstream_version: "1.9.0"
 
 # Go 构建配置
 ldflags: "-s -w"

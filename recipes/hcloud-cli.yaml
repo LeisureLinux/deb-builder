@@ -9,10 +9,10 @@ homepage: https://github.com/hetznercloud/cli
 section: devel
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v1.70.2"
-latest_tag: "v1.70.2"
-commit_hash: "80c634c2e87d2deecf69154d861428f34d2eae08"
-upstream_version: "1.70.2"
+version_tag: "v1.71.0"
+latest_tag: "v1.71.0"
+commit_hash: "4586862bbdc903da4f886c868633480d0659e09c"
+upstream_version: "1.71.0"
 
 # Go 构建配置
 ldflags: "-s -w"
