@@ -9,10 +9,10 @@ homepage: https://github.com/FiloSottile/age
 section: utils
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v1.3.2"
-latest_tag: "v1.3.2"
-commit_hash: "b74dce4cdbe35b5e5f66c06d9612b72f89028758"
-upstream_version: "1.3.2"
+version_tag: "v1.4.0"
+latest_tag: "v1.4.0"
+commit_hash: "27282b6f4feedd127d810e21e119d1ca61fcbadb"
+upstream_version: "1.4.0"
 
 # Go 构建配置
 ldflags: "-s -w"
