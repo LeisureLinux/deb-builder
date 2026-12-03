@@ -9,10 +9,10 @@ homepage: https://github.com/prometheus-community/postgres_exporter
 section: net
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v0.20.1"
-latest_tag: "v0.20.1"
-commit_hash: "867fbcac31cd18c143e244190ea9168cca069827"
-upstream_version: "0.20.1"
+version_tag: "v0.21.1"
+latest_tag: "v0.21.1"
+commit_hash: "05ec47a115a2c5d813e64c664213a88682fc8dc7"
+upstream_version: "0.21.1"
 
 # Go 构建配置
 ldflags: "-s -w"

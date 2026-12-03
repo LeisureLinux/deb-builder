@@ -9,10 +9,10 @@ homepage: https://github.com/letsencrypt/pebble
 section: devel
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v2.10.1"
-latest_tag: "v2.10.1"
-commit_hash: "b1e1ca4f3c30abb64111adaca4544bc5374cc306"
-upstream_version: "2.10.1"
+version_tag: "v2.10.3"
+latest_tag: "v2.10.3"
+commit_hash: "5caaab384f267491d407b1ecaf2286cb69078fc4"
+upstream_version: "2.10.3"
 
 # Go 构建配置
 ldflags: "-s -w"

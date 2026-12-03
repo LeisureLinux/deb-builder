@@ -9,10 +9,10 @@ homepage: https://github.com/strukturag/nextcloud-spreed-signaling
 section: golang
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v2.1.1"
-latest_tag: "v2.1.1"
-commit_hash: "e7a8fb7aa9b99ad9f41e0e1793ce147ed36ecc62"
-upstream_version: "2.1.1"
+version_tag: "v2.2.0"
+latest_tag: "v2.2.0"
+commit_hash: "587adf9d3974a87ba38faff76712364cbf0c3465"
+upstream_version: "2.2.0"
 
 # Go 构建配置
 ldflags: "-s -w"

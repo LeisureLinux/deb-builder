@@ -9,10 +9,10 @@ homepage: https://github.com/oras-project/oras
 section: admin
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v1.3.6"
-latest_tag: "v1.3.6"
-commit_hash: "9b1fc815f6b7fba743f08b9b5c5846639cc11d3c"
-upstream_version: "1.3.6"
+version_tag: "v1.4.0"
+latest_tag: "v1.4.0"
+commit_hash: "fdeb304ddeeb29f6cc9200457b8775908471c3ad"
+upstream_version: "1.4.0"
 
 # Go 构建配置
 ldflags: "-s -w"

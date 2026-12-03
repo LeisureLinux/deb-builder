@@ -9,10 +9,10 @@ homepage: https://github.com/prometheus/node_exporter
 section: net
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v1.12.1"
-latest_tag: "v1.12.1"
-commit_hash: "6044da783597cc3b57aef7580ddcdcff58a4ee99"
-upstream_version: "1.12.1"
+version_tag: "v1.13.1"
+latest_tag: "v1.13.1"
+commit_hash: "0192dd896337e6eeb5935024cd5d8aec431caf3a"
+upstream_version: "1.13.1"
 
 # Go 构建配置
 ldflags: "-s -w"
