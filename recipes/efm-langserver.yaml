@@ -9,10 +9,10 @@ homepage: https://github.com/mattn/efm-langserver
 section: golang
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v0.0.57"
-latest_tag: "v0.0.57"
-commit_hash: "740a66b453977d9fd7c391f57977bdc7d95a6179"
-upstream_version: "0.0.57"
+version_tag: "v0.0.58"
+latest_tag: "v0.0.58"
+commit_hash: "b27c201a4a94c79529f9a5be35876f733f6d5b72"
+upstream_version: "0.0.58"
 
 # Go 构建配置
 ldflags: "-s -w"
