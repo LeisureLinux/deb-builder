@@ -9,10 +9,10 @@ homepage: https://github.com/go-git/go-git
 section: golang
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v5.19.3"
-latest_tag: "v5.19.3"
-commit_hash: "bdae57cc427f94a6f7c627201bfe14508b5e19bd"
-upstream_version: "5.19.3"
+version_tag: "v5.19.4"
+latest_tag: "v5.19.4"
+commit_hash: "9efdc52bc77a6d64a1b98ac6df2f396ba1c4f72d"
+upstream_version: "5.19.4"
 
 # Go 构建配置
 ldflags: "-s -w"
