@@ -9,10 +9,10 @@ homepage: https://github.com/prometheus/pushgateway
 section: net
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v1.11.3"
-latest_tag: "v1.11.3"
-commit_hash: "e803ebd81be5867ff17a21205030611fa033af13"
-upstream_version: "1.11.3"
+version_tag: "v1.11.4"
+latest_tag: "v1.11.4"
+commit_hash: "3e29338978f3046ba1a602d6cca520121ab91112"
+upstream_version: "1.11.4"
 
 # Go 构建配置
 ldflags: "-s -w"

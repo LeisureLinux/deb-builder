@@ -9,10 +9,10 @@ homepage: https://github.com/nginx/nginx-prometheus-exporter
 section: net
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v1.5.3"
-latest_tag: "v1.5.3"
-commit_hash: "9956da7073198e272ff915c5e06c360290c50b6b"
-upstream_version: "1.5.3"
+version_tag: "v1.5.4"
+latest_tag: "v1.5.4"
+commit_hash: "7f52e47f0d5dc5850c0a5f40b46823e94bbedb87"
+upstream_version: "1.5.4"
 
 # Go 构建配置
 ldflags: "-s -w"
