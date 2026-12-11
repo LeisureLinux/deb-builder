@@ -8,10 +8,10 @@ homepage: https://github.com/cli/cli
 section: utils
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v2.106.1"
-latest_tag: "v2.106.1"
-commit_hash: "9171e63e7e6028db976bd064d9f65ce62c93d2ff"
-upstream_version: "2.106.1"
+version_tag: "v2.107.0"
+latest_tag: "v2.107.0"
+commit_hash: "402901daf95f1035868ff9b3ca73ed4e5a9c9e5c"
+upstream_version: "2.107.0"
 
 # Go 构建配置
 ldflags: "-s -w"
