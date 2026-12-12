@@ -10,10 +10,10 @@ homepage: https://github.com/atuinsh/atuin
 section: utils
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v18.27.0"
-latest_tag: "v18.27.0"
-commit_hash: "c9e63c69c97ed06e4005f68339c7171572cbb8c4"
-upstream_version: "18.27.0"
+version_tag: "v18.28.0"
+latest_tag: "v18.28.0"
+commit_hash: "fb681dc1252676e2557a5c5c8e1badad794255bf"
+upstream_version: "18.28.0"
 
 # musl 全静态构建（scripts/pkgs/rust-musl.sh，与 yazi/zoxide 同一套）
 build_script: scripts/pkgs/rust-musl.sh
