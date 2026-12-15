@@ -9,10 +9,10 @@ homepage: https://github.com/junegunn/fzf
 section: utils
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v0.75.0"
-latest_tag: "v0.75.0"
-commit_hash: "c7bf2b8eea25952dd257a466c0afa72faae206fb"
-upstream_version: "0.75.0"
+version_tag: "v0.76.0"
+latest_tag: "v0.76.0"
+commit_hash: "96b2a98076a60bfd837fff21ffa57ca4c671c3ef"
+upstream_version: "0.76.0"
 
 # Go 构建配置
 ldflags: "-s -w"
