@@ -9,10 +9,10 @@ homepage: https://github.com/sigstore/cosign
 section: golang
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v3.1.6"
-latest_tag: "v3.1.6"
-commit_hash: "252f10a80ba871152a12e5ee324ad1e02c85d079"
-upstream_version: "3.1.6"
+version_tag: "v3.1.7"
+latest_tag: "v3.1.7"
+commit_hash: "b885999ed48e497e2d8992e9bb89a3b69eedf687"
+upstream_version: "3.1.7"
 
 # Go 构建配置
 ldflags: "-s -w"

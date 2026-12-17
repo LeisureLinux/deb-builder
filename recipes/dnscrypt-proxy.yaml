@@ -9,10 +9,10 @@ homepage: https://github.com/DNSCrypt/dnscrypt-proxy
 section: net
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "2.1.21"
-latest_tag: "2.1.21"
-commit_hash: "4e175a12a9a5b5cdc43ad455c8530ba5646b2976"
-upstream_version: "2.1.21"
+version_tag: "2.1.22"
+latest_tag: "2.1.22"
+commit_hash: "83bf82e4bbf65394ebb69cd0d1342d0714ce1842"
+upstream_version: "2.1.22"
 
 # Go 构建配置
 ldflags: "-s -w"
