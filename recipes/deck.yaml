@@ -9,10 +9,10 @@ homepage: https://github.com/kong/deck
 section: golang
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v1.70.3"
-latest_tag: "v1.70.3"
-commit_hash: "63f5a2c230721b2b116976faeca24c2fec8ccf13"
-upstream_version: "1.70.3"
+version_tag: "v1.71.0"
+latest_tag: "v1.71.0"
+commit_hash: "8b47f07fce911280fff06841733aa0eb611561e9"
+upstream_version: "1.71.0"
 
 # Go 构建配置
 ldflags: "-s -w"
