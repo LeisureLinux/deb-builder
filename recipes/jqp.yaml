@@ -9,10 +9,10 @@ homepage: https://github.com/noahgorstein/jqp
 section: golang
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v0.8.0"
-latest_tag: "v0.8.0"
-commit_hash: "c0c3a857231679bb6e8fb7dc7d57f8283d93d41a"
-upstream_version: "0.8.0"
+version_tag: "v0.9.0"
+latest_tag: "v0.9.0"
+commit_hash: "79214e6ec436ded2eef3eb6cccc36cc0ad54ae0e"
+upstream_version: "0.9.0"
 
 # Go 构建配置
 ldflags: "-s -w"

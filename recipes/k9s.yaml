@@ -13,10 +13,10 @@ homepage: https://github.com/derailed/k9s
 section: utils
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v0.51.0"
-latest_tag: "v0.51.0"
-commit_hash: "558caafe7ba067467de46b320cc22ef11fef9c34"
-upstream_version: "0.51.0"
+version_tag: "v0.60.0"
+latest_tag: "v0.60.0"
+commit_hash: "04f008ac9822ce10cac1483a45e372ae75a6208d"
+upstream_version: "0.60.0"
 
 # 打包架构：CI 每个架构一台原生 runner（amd64→x64, arm64→arm64）
 target_arches:

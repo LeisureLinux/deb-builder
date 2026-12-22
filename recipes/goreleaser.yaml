@@ -8,10 +8,10 @@ homepage: https://github.com/goreleaser/goreleaser
 section: devel
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v2.20.3"
-latest_tag: "v2.20.3"
-commit_hash: "a6edafaafe0fd15a4725e917beac26305ba67738"
-upstream_version: "2.20.3"
+version_tag: "v2.20.7"
+latest_tag: "v2.20.7"
+commit_hash: "e30a3e02f04f0ee596546ab8b78932ee714721b7"
+upstream_version: "2.20.7"
 
 # Go 构建配置
 ldflags: "-s -w"

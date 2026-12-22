@@ -9,10 +9,10 @@ homepage: https://github.com/prometheus-community/ipmi_exporter
 section: net
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v1.10.1"
-latest_tag: "v1.10.1"
-commit_hash: "291d0107bdab44df5a7ff50ce552ee3ccc23b52a"
-upstream_version: "1.10.1"
+version_tag: "v1.11.1"
+latest_tag: "v1.11.1"
+commit_hash: "d344cf3acd79366484101398e78b70fbc7e79d36"
+upstream_version: "1.11.1"
 
 # Go 构建配置
 ldflags: "-s -w"

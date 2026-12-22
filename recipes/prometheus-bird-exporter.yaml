@@ -9,10 +9,10 @@ homepage: https://github.com/czerwonk/bird_exporter
 section: net
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v1.7.2"
-latest_tag: "v1.7.2"
-commit_hash: "977b55273e1b84c06f1ff002fab1f5bb67ec13d3"
-upstream_version: "1.7.2"
+version_tag: "v1.7.3"
+latest_tag: "v1.7.3"
+commit_hash: "10f7cb8157fede5f4424d9aefd4ae4239ef61ed7"
+upstream_version: "1.7.3"
 
 # Go 构建配置
 ldflags: "-s -w"
