@@ -9,10 +9,10 @@ homepage: https://github.com/jhillyerd/enmime
 section: golang
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v2.5.0"
-latest_tag: "v2.5.0"
-commit_hash: "6c69c1c37bf7d273337b7d568f971013aa4b38d6"
-upstream_version: "2.5.0"
+version_tag: "v2.6.0"
+latest_tag: "v2.6.0"
+commit_hash: "ea80235e5225908ccc0b4518f224450b42ef44e4"
+upstream_version: "2.6.0"
 
 # Go 构建配置
 ldflags: "-s -w"

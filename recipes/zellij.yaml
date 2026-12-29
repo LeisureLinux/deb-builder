@@ -10,10 +10,10 @@ homepage: https://github.com/zellij-org/zellij
 section: utils
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v0.46.0"
-latest_tag: "v0.46.0"
-commit_hash: "aedee21cb0d58d716496e7f6c66ba0b6f08045d8"
-upstream_version: "0.46.0"
+version_tag: "v0.46.2"
+latest_tag: "v0.46.2"
+commit_hash: "58296b53e0e51bf2c33e353fbc31f6f272f27336"
+upstream_version: "0.46.2"
 
 # musl 全静态构建（scripts/pkgs/rust-musl.sh，与 yazi/zoxide 同一套）
 build_script: scripts/pkgs/rust-musl.sh

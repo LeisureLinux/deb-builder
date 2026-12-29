@@ -8,10 +8,10 @@ homepage: https://github.com/mikefarah/yq
 section: utils
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v4.54.3"
-latest_tag: "v4.54.3"
-commit_hash: "f2944b823f84906a127dbd29e4c2a3e60c4e550e"
-upstream_version: "4.54.3"
+version_tag: "v4.55.1"
+latest_tag: "v4.55.1"
+commit_hash: "c445872bc57a912fb752f753abb620fd249f8f09"
+upstream_version: "4.55.1"
 
 # Go 构建配置
 ldflags: "-s -w"

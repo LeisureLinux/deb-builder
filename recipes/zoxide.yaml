@@ -20,10 +20,10 @@ homepage: https://github.com/ajeetdsouza/zoxide
 section: utils
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v0.10.0"
-latest_tag: "v0.10.0"
-commit_hash: "f84f9a3e1d16fabf3e34b199ec7d552993b41f29"
-upstream_version: "0.10.0"
+version_tag: "v0.11.0"
+latest_tag: "v0.11.0"
+commit_hash: "155acd3c836306a662b02983e4b77bcfe3a5e9dd"
+upstream_version: "0.11.0"
 
 # musl 全静态，不依赖发行版 glibc（同 yazi）
 build_script: scripts/pkgs/zoxide.sh
