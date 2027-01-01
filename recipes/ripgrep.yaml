@@ -8,10 +8,10 @@ homepage: https://github.com/BurntSushi/ripgrep
 section: utils
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "15.2.0"
-latest_tag: "15.2.0"
-commit_hash: "e89fff89ac9af12e8d4ce9d5fd07beb408ca730f"
-upstream_version: "15.2.0"
+version_tag: "16.0.0"
+latest_tag: "16.0.0"
+commit_hash: "669cb4c755db20b26c3af3d923c042ae224c7496"
+upstream_version: "16.0.0"
 
 # Rust 项目：使用 cargo 构建
 language: rust

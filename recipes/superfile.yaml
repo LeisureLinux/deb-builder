@@ -13,10 +13,10 @@ homepage: https://github.com/yorukot/superfile
 section: utils
 
 # 版本策略：锁定上游最新稳定 tag，并在 control 里记录 commit hash
-version_tag: "v1.6.0"
-latest_tag: "v1.6.0"
-commit_hash: "865dba26c1d8d35b95bd7b7501ebdeac66ce2618"
-upstream_version: "1.6.0"
+version_tag: "v1.6.1"
+latest_tag: "v1.6.1"
+commit_hash: "0352cc5a6637aa24c7a940018044e0a1a11992b1"
+upstream_version: "1.6.1"
 
 # 打包架构：CI 每个架构一台原生 runner（amd64→x64, arm64→arm64）
 target_arches:
