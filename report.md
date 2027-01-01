@@ -5,59 +5,59 @@
 | 包 | GitHub 仓库 | 上游最新 | 官方 .deb | 缺口(suite/arch) |
 |---|---|---|---|---|
 | minica | paultag/minica |  | — | — |
-| golang-github-benbjohnson-tmpl-dev | benbjohnson/tmpl | v1.1.0 | — | — |
-| amazon-ecr-credential-helper | awslabs/amazon-ecr-credential-helper | v0.13.0 | — | — |
-| amfora | makeworld-the-better-one/amfora | v1.11.0 | — | — |
-| arduino-builder | arduino/arduino-builder | 1.6.1 | — | — |
-| aws-nuke | rebuy-de/aws-nuke | v2.25.0 | — | — |
-| badger | dgraph-io/badger | v4.9.6 | — | — |
-| balboa | DCSO/balboa | v2.1.2 | — | — |
-| burrow | linkedin/Burrow | v1.9.6 | — | — |
-| c2go | elliotchance/c2go | v0.26.11 | — | — |
-| caddy | caddyserver/caddy | v2.11.9 | amd64,arm64,armhf,riscv64,s390x | — |
+| golang-github-benbjohnson-tmpl-dev | benbjohnson/tmpl |  | — | — |
+| amazon-ecr-credential-helper | awslabs/amazon-ecr-credential-helper |  | — | — |
+| amfora | makeworld-the-better-one/amfora |  | — | — |
+| arduino-builder | arduino/arduino-builder |  | — | — |
+| aws-nuke | rebuy-de/aws-nuke |  | — | — |
+| badger | dgraph-io/badger |  | — | — |
+| balboa | DCSO/balboa |  | — | — |
+| burrow | linkedin/Burrow |  | — | — |
+| c2go | elliotchance/c2go |  | — | — |
+| caddy | caddyserver/caddy |  | — | — |
 | canid | britram/canid |  | — | — |
-| certinfo | pete911/certinfo | v1.0.41 | — | — |
+| certinfo | pete911/certinfo |  | — | — |
 | yubikey-agent | FiloSottile/yubikey-agent |  | — | — |
 | clipman | yory8/clipman |  | — | — |
-| cloudsql-proxy | GoogleCloudPlatform/cloudsql-proxy | v1.38.6 | — | — |
-| cobra-cli | spf13/cobra-cli | v1.3.0 | — | — |
-| crowdsec | crowdsecurity/crowdsec | v1.8.2 | — | — |
-| crowdsec-custom-bouncer | crowdsecurity/cs-custom-bouncer | v0.0.22 | — | — |
-| crowdsec-firewall-bouncer | crowdsecurity/cs-firewall-bouncer | v0.0.38 | — | — |
-| crun | containers/crun | 1.31 | — | — |
-| ymuse | yktoo/ymuse | v0.22 | amd64 | — |
-| deck | kong/deck | v1.70.1 | amd64,arm64 | — |
-| golang-github-yggdrasil-network-yggdrasil-go-dev | yggdrasil-network/yggdrasil-go | v0.5.15 | amd64,arm64,armhf,i386 | — |
-| miller | johnkerl/miller | v6.23.1 | amd64,arm64,armhf,riscv64,s390x | — |
-| dmarc-cat | keltia/dmarc-cat | v0.15.0 | — | — |
-| docker-registry | docker/distribution | v3.1.2 | — | — |
-| duf | muesli/duf | v0.9.1 | amd64,arm64,armhf | — |
-| easygen | go-easygen/easygen | v5.3.0 | amd64,arm64 | — |
-| efm-langserver | mattn/efm-langserver | v0.0.57 | — | — |
-| emd | mh-cbon/emd | 1.0.1 | amd64 | — |
-| ethflux | DCSO/ethflux | v1.0 | — | — |
-| fdroidcl | mvdan/fdroidcl | v0.8.1 | — | — |
-| fever | DCSO/fever | v1.4.0 | — | — |
-| ffcvt | suntong/ffcvt | v1.15.0 | amd64 | — |
-| ffuf | ffuf/ffuf | v2.3.0 | — | — |
-| fq | wader/fq | v0.18.0 | — | — |
-| fscrypt | google/fscrypt | v0.3.7 | — | — |
-| fzf | junegunn/fzf | v0.75.0 | amd64,arm64,armhf,loong64,riscv64,s390x | — |
-| g10k | xorpaul/g10k | v0.12.0 | amd64,arm64 | — |
+| cloudsql-proxy | GoogleCloudPlatform/cloudsql-proxy |  | — | — |
+| cobra-cli | spf13/cobra-cli |  | — | — |
+| crowdsec | crowdsecurity/crowdsec |  | — | — |
+| crowdsec-custom-bouncer | crowdsecurity/cs-custom-bouncer |  | — | — |
+| crowdsec-firewall-bouncer | crowdsecurity/cs-firewall-bouncer |  | — | — |
+| crun | containers/crun |  | — | — |
+| ymuse | yktoo/ymuse |  | — | — |
+| deck | kong/deck |  | — | — |
+| golang-github-yggdrasil-network-yggdrasil-go-dev | yggdrasil-network/yggdrasil-go |  | — | — |
+| miller | johnkerl/miller |  | — | — |
+| dmarc-cat | keltia/dmarc-cat |  | — | — |
+| docker-registry | docker/distribution |  | — | — |
+| duf | muesli/duf |  | — | — |
+| easygen | go-easygen/easygen |  | — | — |
+| efm-langserver | mattn/efm-langserver |  | — | — |
+| emd | mh-cbon/emd |  | — | — |
+| ethflux | DCSO/ethflux |  | — | — |
+| fdroidcl | mvdan/fdroidcl |  | — | — |
+| fever | DCSO/fever |  | — | — |
+| ffcvt | suntong/ffcvt |  | — | — |
+| ffuf | ffuf/ffuf |  | — | — |
+| fq | wader/fq |  | — | — |
+| fscrypt | google/fscrypt |  | — | — |
+| fzf | junegunn/fzf |  | — | — |
+| g10k | xorpaul/g10k |  | — | — |
 | garagemq | valinurovam/garagemq |  | — | — |
-| gdu | dundee/gdu | v5.39.0 | — | — |
-| ggd-utils | gogetdata/ggd-utils | v1.0.0 | — | — |
-| gifwrap | liamg/gifwrap | v0.0.7 | — | — |
-| git-credential-oauth | hickford/git-credential-oauth | v0.18.0 | — | — |
-| gitbatch | isacikgoz/gitbatch | v0.6.1 | — | — |
-| xq | sibprogrammer/xq | v1.5.1 | — | — |
+| gdu | dundee/gdu |  | — | — |
+| ggd-utils | gogetdata/ggd-utils |  | — | — |
+| gifwrap | liamg/gifwrap |  | — | — |
+| git-credential-oauth | hickford/git-credential-oauth |  | — | — |
+| gitbatch | isacikgoz/gitbatch |  | — | — |
+| xq | sibprogrammer/xq |  | — | — |
 | go-mtpfs | hanwen/go-mtpfs |  | — | — |
 | go-qrcode | skip2/go-qrcode |  | — | — |
 | go-rpmdb | knqyf263/go-rpmdb |  | — | — |
-| gobgpd | osrg/gobgp | v4.12.0 | — | — |
-| gobuster | OJ/gobuster | v3.8.2 | — | — |
-| gocc | goccmack/gocc | v1.0.2 | — | — |
-| gocryptfs | rfjakob/gocryptfs | v2.7.0 | — | — |
+| gobgpd | osrg/gobgp |  | — | — |
+| gobuster | OJ/gobuster |  | — | — |
+| gocc | goccmack/gocc |  | — | — |
+| gocryptfs | rfjakob/gocryptfs |  | — | — |
 | goiardi | ctdk/goiardi |  | — | — |
 | gokey | cloudflare/gokey |  | — | — |
 | go-bindata | jteeuwen/go-bindata |  | — | — |
